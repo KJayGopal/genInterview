@@ -1,7 +1,7 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
+import 'package:gen_interview/pages/biometric_page.dart';
 import 'package:gen_interview/pages/login_page.dart';
-import 'package:gen_interview/home_page.dart';
 
 class AuthGate extends StatelessWidget {
   const AuthGate({super.key});
@@ -20,7 +20,7 @@ class AuthGate extends StatelessWidget {
 
         // logged in
         if (snapshot.hasData) {
-          return const HomePage();
+          return const BiometricGate();
         }
 
         // not logged in
